@@ -1,0 +1,19 @@
+# 编译产物
+*.exe
+*.test
+*.out
+
+# CA 证书和私钥（应重新生成，不提交）
+ca.crt
+ca.key
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
